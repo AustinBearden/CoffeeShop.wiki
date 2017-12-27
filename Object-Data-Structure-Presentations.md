@@ -14,4 +14,4 @@ A Map
 
 
 
-<a href="https://github.com/AustinBearden/CoffeeShop/wiki"><-- BACK to HOME</a>
+<a href="https://github.com/AustinBearden/CoffeeShop/wiki" style="footer"><-- BACK to HOME</a>
